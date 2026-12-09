@@ -21,13 +21,18 @@ function App() {
       category: "asin",
       sizes: [
         { 
-          name: "Reguler", 
+          name: "Hampers", 
+          price: "Rp 160.000",
+          image: "/assets/roasted-chicken.jpeg" 
+        },
+        { 
+          name: "Plastik", 
           price: "Rp 150.000",
           image: "/assets/roasted-chicken.jpeg" 
         },
         { 
           name: "Keranjang", 
-          price: "Rp 200.000",
+          price: "Rp 210.000",
           image: "/assets/roastedchick.jpeg" 
         },
       ],
@@ -44,7 +49,12 @@ function App() {
       sizes: [
         { 
           name: "Reguler", 
-          price: "Rp 175.000",
+          price: "Rp 185.000",
+          image: "/assets/bread.png"
+        },
+        { 
+          name: "Cup", 
+          price: "Rp 195.000",
           image: "/assets/bread.png"
         },
       ],
@@ -61,12 +71,12 @@ function App() {
       sizes: [
         { 
           name: "Kotak", 
-          price: "Rp 125.000",
+          price: "Rp 135.000",
           image: "/assets/picnic2.jpeg"
         },
         { 
           name: "Bulat", 
-          price: "Rp 225.000",
+          price: "Rp 250.000",
           image: "/assets/picnic.png"
         }
       ],
@@ -126,8 +136,13 @@ function App() {
       category: "asin",
       sizes: [
         { 
-          name: "Reguler", 
+          name: "Cup", 
           price: "Rp 160.000",
+          image: "/assets/pastel.png"
+        },
+        { 
+          name: "Reguler", 
+          price: "Rp 210.000",
           image: "/assets/pastel.png"
         }
       ],
@@ -161,7 +176,7 @@ function App() {
       sizes: [
         { 
           name: "Reguler", 
-          price: "Rp 150.000",
+          price: "Rp 170.000",
           image: "/assets/steak.jpeg"
         }
       ],
@@ -178,7 +193,7 @@ function App() {
       sizes: [
         { 
           name: "Reguler", 
-          price: "Rp 125.000",
+          price: "Rp 135.000",
           image: "/assets/galantine.jpeg"
         }
       ],
@@ -195,7 +210,12 @@ function App() {
       sizes: [
         { 
           name: "Reguler", 
-          price: "Rp 125.000",
+          price: "Rp 115.000",
+          image: "/assets/fudgy.jpeg"
+        },
+        { 
+          name: "Hias Huruf", 
+          price: "Rp 135.000",
           image: "/assets/fudgy.jpeg"
         }
       ],
@@ -251,7 +271,7 @@ function App() {
       sizes: [
         { 
           name: "Reguler (isi 20 pcs)", 
-          price: "Rp 125.000",
+          price: "Rp 135.000",
           image: "/assets/nastar.jpeg"
         }
       ],
